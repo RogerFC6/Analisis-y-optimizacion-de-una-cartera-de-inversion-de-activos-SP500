@@ -1,0 +1,2 @@
+# Analisis-y-optimizacion-de-una-cartera-de-inversion-de-activos-SP500
+En este proyecto use Python para desarrollar un analisis cuantitativo y presentar resultados. El analisis que hice esta compuesto por: Analisis de retorno y volatilidad; Evaluacion del rendimiento ajustado al riesgo; Analisis de correlaciones y diversificacion; Optimizacion de cartera y frontera eficiente; presentacion de resultados en dashboard.
